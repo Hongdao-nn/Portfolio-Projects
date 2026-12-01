@@ -12,6 +12,7 @@ Here is a summary of the projects included in this repository:
 
 | Project | Domain | Tech Stack | Key Analytics Methods |
 | :--- | :--- | :--- | :--- |
+| [FMCG Demand Forecasting & Replenishment Risk](./fmcg-forecast-core) | FMCG / Supply Chain | Python, XGBoost, Pandas, Matplotlib | 28-Day Demand Forecasting, Expanding-Window CV, Supply Stress Testing |
 | [Logistics & SLA Performance](file:///d:/GITHUB_PROJECT/Portfolio-Projects/Global-Superstore-Logistics-Project) | Supply Chain / Retail | SQL Server, Power BI, PDF Reporting | ETL, SLA Compliance, Cost-Priority Optimization |
 | [E-commerce Customer & Retention Analysis](file:///d:/GITHUB_PROJECT/Portfolio-Projects/Olist_Project) | E-commerce Marketplace | PostgreSQL, Python, Pandas, Seaborn | RFM Segmentation, Cohort Retention Analysis |
 | [AI Impact on Tech Workforce Dashboard](file:///d:/GITHUB_PROJECT/Portfolio-Projects/WORKBANK-Data-Tech-Project) | HR Tech / Labor Market | Python, Streamlit, Scikit-Learn, Plotly | K-Means Clustering, Jaccard Similarity Index |
@@ -20,6 +21,14 @@ Here is a summary of the projects included in this repository:
 ---
 
 ## Deep Dive Into Projects
+
+### 0. FMCG Demand Forecasting & Replenishment Risk Core
+* **Goal**: Forecast 28-day SKU-level demand across 100 high-volume Foods items (public Walmart M5 dataset) and translate forecasts into replenishment priorities and supply disruption stress tests.
+* **Key Results**:
+  * **Leakage-Free Forecasting**: Engineered lag-28+ and rolling features with 3-fold expanding-window CV and a 28-day holdout, reducing holdout MAE by **16.10%** (`5.68` -> `4.77`) and bias to `-0.04%` versus the lag-28 baseline.
+  * **Inventory Decisioning & Stress Test**: Flagged `45` stockout-risk SKUs (`$4,496.38` simulated sales value at risk) and quantified resilience under a `-20%` inbound disruption (`+$386.52` incremental risk, `4` newly exposed SKUs).
+* **Tech Stack**: Python, XGBoost, Pandas, Scikit-Learn, Matplotlib.
+* **Go to Project**: [fmcg-forecast-core](./fmcg-forecast-core)
 
 ### 1. Supply Chain & Logistics SLA Optimization
 * **Goal**: Analyze logistics performance and evaluate Service Level Agreement (SLA) compliance to identify bottlenecks and optimize shipping costs.
@@ -55,9 +64,9 @@ Here is a summary of the projects included in this repository:
 
 ## Tech Stack & Core Competencies
 
-* **Languages**: SQL (PostgreSQL, SQL Server), Python (Pandas, NumPy, Scikit-Learn, Plotly, Streamlit), HTML/CSS/JavaScript
+* **Languages**: SQL (PostgreSQL, SQL Server), Python (Pandas, NumPy, Scikit-Learn, XGBoost, Plotly, Streamlit), HTML/CSS/JavaScript
 * **Data Visualization / BI**: Power BI Desktop, Seaborn, Matplotlib
-* **Methodologies**: RFM Analysis, Cohort Retention, Database Modeling (ERD), Machine Learning (Clustering, Distance Metrics), ETL Pipelines
+* **Methodologies**: Demand Forecasting (Time-Series ML), Supply Risk Simulation, RFM Analysis, Cohort Retention, Database Modeling (ERD), Machine Learning (Clustering, Distance Metrics), ETL Pipelines
 
 ---
 *Feel free to browse through the directories to explore the source code, SQL scripts, and analytical dashboards!*

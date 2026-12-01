@@ -1,0 +1,2 @@
+model,holdout_start_day,holdout_end_day,mae,aggregate_absolute_error_rate,bias_rate
+lag_28_baseline,1886,1913,5.682857142857143,0.5430902078569234,0.01174101505170825

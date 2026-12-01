@@ -1,0 +1,9 @@
+{
+  "state": "CA",
+  "selected_store": "CA_1",
+  "matched_category": "FOODS",
+  "item_count": 100,
+  "row_count": 191300,
+  "forecast_horizon_days": 28,
+  "source": "Public Walmart M5 competition data. Not Nestle data."
+}
